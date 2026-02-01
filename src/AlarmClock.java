@@ -3,7 +3,6 @@ import java.awt.*;
 import java.io.File;
 import java.io.IOException;
 import java.time.LocalTime;
-import java.util.Optional;
 import java.util.Scanner;
 
 public class AlarmClock implements Runnable {
